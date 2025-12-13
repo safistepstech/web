@@ -83,6 +83,61 @@
     height: 55px;
     display: block;
 }
+@font-face {
+    font-family: "Rostex";
+    src: url("Rostex-Regular.woff2") format("woff2"),
+         url("Rostex-Regular.woff") format("woff"),
+         url("Rostex-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+h1 {
+    font-family: Rostex;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: url('6.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #0f1724;
+  -webkit-font-smoothing: antialiased;
+}/* Dropdown background IMAGE */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: url("6.jpg") center/cover no-repeat; 
+  min-width: 180px;
+  border-radius: 12px;
+  padding: 10px 0;
+  margin-top: 8px;
+  border: 1px solid rgba(15,23,36,0.12);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  z-index: 99;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px 14px;
+  color: white;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.6);
+}
+
+.dropdown-content a:hover {
+  background: rgba(0,0,0,0.35);
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.left {
+  background-color: #ffffff;
+  padding: 22px;
+  border-radius: 16px;
+}
+}
+
+
 
   </style>
 </head>
@@ -96,8 +151,9 @@
 </div>
 
       <div>
-        <h1>Steps Tech</h1>
-        <div style="font-size:12px;color:var(--muted)"><b>Web Development<b></div>
+        <h1 style="font-family: Rostex;">Steps Tech</h1>
+
+        <div style="font-size:12px;color:var(--muted)"><b>Turning Ideas into Digital Growth<b></div>
       </div>
     </div>
     <div class="nav-links" aria-hidden="false">
@@ -130,8 +186,7 @@
         </div>
       </div>
 
-      <div class="right-col">
-        <div class="image-card" role="img" aria-label="Marketing hero image"></div>
+ 
 
         <div class="plan">
           <strong style="color:var(--brand)">Monthly Full Package</strong>
@@ -177,13 +232,11 @@
     <section id="portfolio">
       <h3 class="section-title">Portfolio</h3>
       <div class="gallery" id="gallery" aria-label="Gallery">
-        <img src="https://picsum.photos/seed/lt1/800/600" data-large="https://picsum.photos/seed/lt1/1400/1000" alt="portfolio1">
-        <img src="https://picsum.photos/seed/lt2/800/600" data-large="https://picsum.photos/seed/lt2/1400/1000" alt="portfolio2">
-        <img src="https://picsum.photos/seed/lt3/800/600" data-large="https://picsum.photos/seed/lt3/1400/1000" alt="portfolio3">
-        <img src="https://picsum.photos/seed/lt4/800/600" data-large="https://picsum.photos/seed/lt4/1400/1000" alt="portfolio4">
-        <img src="https://picsum.photos/seed/lt5/800/600" data-large="https://picsum.photos/seed/lt5/1400/1000" alt="portfolio5">
-        <img src="https://picsum.photos/seed/lt6/800/600" data-large="https://picsum.photos/seed/lt6/1400/1000" alt="portfolio6">
-      </div>
+        <img src="1.jpg" alt="portfolio1">
+        <img src="2.jpg" alt="portfolio2">
+        <img src="3.jpg" alt="portfolio3">
+        <img src="4.jpg" alt="portfolio4">
+              </div>
     </section>
 
     <!-- CONTACT -->
